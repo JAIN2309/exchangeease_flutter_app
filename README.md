@@ -1,5 +1,7 @@
 # ExchangeEase - Currency Converter
 
+[![Live Demo](https://img.shields.io/badge/demo-live-blue.svg)](https://jain2309.github.io/exchangeease_flutter_app/)
+
 A modern Flutter currency converter app with real-time exchange rates, featuring a beautiful UI and comprehensive currency support.
 
 ## Features

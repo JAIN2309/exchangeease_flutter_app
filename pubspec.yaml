@@ -42,7 +42,7 @@ dependencies:
   dropdown_search: ^5.0.6
   
   # For number formatting
-  intl: ^0.19.0
+  intl: ^0.20.2
   
   # For shared preferences
   shared_preferences: ^2.2.2
